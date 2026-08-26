@@ -1,0 +1,102 @@
+import type { Config } from "tailwindcss";
+
+const config: Config = {
+  darkMode: "class",
+  content: [
+    "./pages/**/*.{js,ts,jsx,tsx,mdx}",
+    "./components/**/*.{js,ts,jsx,tsx,mdx}",
+    "./app/**/*.{js,ts,jsx,tsx,mdx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        "on-tertiary": "#ffffff",
+        "on-surface-variant": "#4b4355",
+        "primary": "#7b22de",
+        "surface-container-highest": "#e8ddff",
+        "on-error-container": "#93000a",
+        "surface-dim": "#e0d4ff",
+        "outline": "#7d7386",
+        "tertiary-container": "#884cff",
+        "surface-tint": "#7d27e1",
+        "primary-fixed-dim": "#d8b9ff",
+        "on-tertiary-fixed": "#24005b",
+        "secondary-container": "#f569fd",
+        "error-container": "#ffdad6",
+        "bg-base": "#FBF8FF",
+        "deep-navy": "#000033",
+        "surface-container-high": "#ede4ff",
+        "on-primary-fixed-variant": "#6200bc",
+        "primary-fixed": "#eddcff",
+        "on-error": "#ffffff",
+        "error": "#ba1a1a",
+        "on-surface": "#1e1539",
+        "secondary": "#a30db1",
+        "outline-variant": "#cec2d7",
+        "on-primary": "#ffffff",
+        "on-secondary-container": "#680071",
+        "inverse-primary": "#d8b9ff",
+        "surface-container-low": "#f8f1ff",
+        "inverse-surface": "#342b4f",
+        "on-secondary-fixed-variant": "#7e0089",
+        "on-background": "#1e1539",
+        "primary-container": "#9546f9",
+        "tertiary-fixed": "#eaddff",
+        "surface-variant": "#e8ddff",
+        "surface": "#fdf7ff",
+        "surface-container-lowest": "#ffffff",
+        "surface-bright": "#fdf7ff",
+        "surface-container": "#f3eaff",
+        "tertiary": "#7116f5",
+        "on-tertiary-container": "#fffbff",
+        "bg-subtle": "#F5EEFF",
+        "secondary-fixed": "#ffd6fa",
+        "accent-teal": "#00A4A6",
+        "on-secondary-fixed": "#37003c",
+        "on-primary-container": "#fffbff",
+        "inverse-on-surface": "#f5eeff",
+        "on-primary-fixed": "#290055",
+        "tertiary-fixed-dim": "#d1bcff",
+        "secondary-fixed-dim": "#ffa9fd",
+        "on-secondary": "#ffffff",
+        "on-tertiary-fixed-variant": "#5800c8",
+        "background": "#fdf7ff"
+      },
+      borderRadius: {
+        "DEFAULT": "1rem",
+        "lg": "2rem",
+        "xl": "3rem",
+        "full": "9999px"
+      },
+      spacing: {
+        "gutter": "24px",
+        "margin-desktop": "64px",
+        "unit": "8px",
+        "container-max": "1280px",
+        "margin-mobile": "20px"
+      },
+      fontFamily: {
+        "headline-lg-mobile": ["var(--font-hanken)", "sans-serif"],
+        "body-md": ["var(--font-vietnam)", "sans-serif"],
+        "display-lg": ["var(--font-hanken)", "sans-serif"],
+        "label-sm": ["var(--font-vietnam)", "sans-serif"],
+        "body-lg": ["var(--font-vietnam)", "sans-serif"],
+        "headline-lg": ["var(--font-hanken)", "sans-serif"],
+        "label-md": ["var(--font-vietnam)", "sans-serif"],
+        "headline-md": ["var(--font-hanken)", "sans-serif"]
+      },
+      fontSize: {
+        "headline-lg-mobile": ["32px", { lineHeight: "40px", fontWeight: "700" }],
+        "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+        "display-lg": ["64px", { lineHeight: "72px", letterSpacing: "-0.02em", fontWeight: "800" }],
+        "label-sm": ["12px", { lineHeight: "16px", fontWeight: "500" }],
+        "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+        "headline-lg": ["48px", { lineHeight: "56px", letterSpacing: "-0.01em", fontWeight: "700" }],
+        "label-md": ["14px", { lineHeight: "20px", letterSpacing: "0.01em", fontWeight: "600" }],
+        "headline-md": ["32px", { lineHeight: "40px", fontWeight: "600" }]
+      }
+    },
+  },
+  plugins: [],
+};
+export default config;
